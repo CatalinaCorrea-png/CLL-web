@@ -166,9 +166,34 @@ cd client && npm install && npm run dev
 
 ## Despliegue
 
-`main` es la rama desplegada en producción. Dokploy construye las imágenes con
+`main` es la rama desplegada en producción con Docker. Dokploy construye las imágenes con
 `docker-compose.yml`, inyecta las variables de entorno y publica los dominios de `web` y
 `api` a través de Traefik.
+
+### Deploy estático (Cloudflare Pages)
+
+La rama `estatica-main` convierte el sitio en 100 % estático: el client no depende del
+servidor Node ni de MySQL. Los datos de fabricación se importan como JSON en build time.
+El backend (`server/`, Docker, `docker-compose.yml`) queda en el repo como referencia pero
+**no se usa** en este modo.
+
+**Configurar en Cloudflare Pages:**
+
+| Campo | Valor |
+|---|---|
+| Branch de producción | `estatica-main` |
+| Build command | `cd client && npm install && npm run build` |
+| Build output directory | `client/dist` |
+| Node.js version | 20 |
+
+El fallback SPA es automático en Cloudflare Pages (no hay `404.html` en el build, así que
+cualquier ruta que no sea un archivo existente recibe `index.html`).
+
+Los headers de caché están en `client/public/_headers` y se aplican automáticamente en
+Cloudflare Pages.
+
+**Alternativa Apache (Hostinger):** subir el contenido de `client/dist/` a la raíz del
+hosting. El `.htaccess` incluido cubre el fallback SPA y las reglas de caché.
 
 ---
 
