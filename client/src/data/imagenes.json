@@ -1,0 +1,307 @@
+{
+  "murales": [
+    {
+      "id": 1,
+      "imageUrl": "/murales/arg/mural-1.webp",
+      "imageUrl2": "/murales/arg/mural-1-1.webp"
+    },
+    {
+      "id": 2,
+      "imageUrl": "/murales/arg/mural-4.webp",
+      "imageUrl2": "/murales/arg/mural-4-1.webp"
+    },
+    {
+      "id": 3,
+      "imageUrl": "/murales/arg/mural-2.webp",
+      "imageUrl2": "/murales/arg/mural-2-2.webp"
+    },
+    {
+      "id": 4,
+      "imageUrl": "/murales/arg/mural-3-4.webp",
+      "imageUrl2": "/murales/arg/mural-3-2.webp"
+    },
+    {
+      "id": 5,
+      "imageUrl": "/murales/ch/mural-5.webp",
+      "imageUrl2": "/murales/ch/mural-5-1.webp"
+    },
+    {
+      "id": 6,
+      "imageUrl": "/murales/ch/mural-7.webp",
+      "imageUrl2": "/murales/ch/mural-7-1.webp"
+    },
+    {
+      "id": 7,
+      "imageUrl": "/murales/arg/mural-5.webp",
+      "imageUrl2": "/murales/arg/mural-5-1.webp"
+    },
+    {
+      "id": 8,
+      "imageUrl": "/murales/ch/mural-9-1.webp",
+      "imageUrl2": "/murales/ch/mural-9.webp"
+    },
+    {
+      "id": 9,
+      "imageUrl": "/murales/arg/mural-7.webp",
+      "imageUrl2": "/murales/arg/mural-7-1.webp"
+    },
+    {
+      "id": 10,
+      "imageUrl": "/murales/arg/mural-10-2.webp",
+      "imageUrl2": "/murales/ch/mural-12-1.webp"
+    },
+    {
+      "id": 11,
+      "imageUrl": "/murales/ch/mural-13.webp",
+      "imageUrl2": "/murales/ch/mural-13-1.webp"
+    },
+    {
+      "id": 12,
+      "imageUrl": "/murales/ch/mural-14.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 13,
+      "imageUrl": "/murales/ch/mural-16.webp",
+      "imageUrl2": "/murales/ch/mural-16-1.webp"
+    },
+    {
+      "id": 14,
+      "imageUrl": "/murales/ch/mural-18.webp",
+      "imageUrl2": "/murales/ch/mural-18-1.webp"
+    },
+    {
+      "id": 15,
+      "imageUrl": "/murales/ch/mural-19.webp",
+      "imageUrl2": "/murales/ch/mural-19-1.webp"
+    },
+    {
+      "id": 16,
+      "imageUrl": "/murales/ch/mural-25.webp",
+      "imageUrl2": "/murales/ch/mural-25-1.webp"
+    },
+    {
+      "id": 17,
+      "imageUrl": "/murales/ch/mural-23.webp",
+      "imageUrl2": "/murales/ch/mural-23-1.webp"
+    }
+  ],
+  "bateas": [
+    {
+      "id": 18,
+      "imageUrl": "/bateas/arg/batea-1.webp",
+      "imageUrl2": "/bateas/arg/batea-1-1.webp"
+    },
+    {
+      "id": 19,
+      "imageUrl": "/bateas/ch/batea-3.webp",
+      "imageUrl2": "/bateas/ch/batea-3-1.webp"
+    },
+    {
+      "id": 20,
+      "imageUrl": "/bateas/arg/batea-isla-1.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 21,
+      "imageUrl": "/bateas/arg/batea-3.webp",
+      "imageUrl2": "/bateas/arg/batea-3-1.webp"
+    },
+    {
+      "id": 22,
+      "imageUrl": "/bateas/ch/batea-8.webp",
+      "imageUrl2": "/bateas/ch/batea-8-1.webp"
+    },
+    {
+      "id": 23,
+      "imageUrl": "/bateas/arg/batea-isla-3.webp",
+      "imageUrl2": "/bateas/arg/batea-isla-3-2.webp"
+    },
+    {
+      "id": 24,
+      "imageUrl": "/bateas/arg/batea-5.webp",
+      "imageUrl2": "/bateas/arg/batea-5-1.webp"
+    },
+    {
+      "id": 25,
+      "imageUrl": "/bateas/arg/batea-6.webp",
+      "imageUrl2": "/bateas/arg/batea-6-1.webp"
+    },
+    {
+      "id": 26,
+      "imageUrl": "/bateas/ch/batea-isla-2.webp",
+      "imageUrl2": "/bateas/ch/batea-isla-2-1.webp"
+    },
+    {
+      "id": 27,
+      "imageUrl": "/bateas/arg/batea-isla-7.webp",
+      "imageUrl2": "/bateas/arg/batea-isla-7-1.webp"
+    },
+    {
+      "id": 28,
+      "imageUrl": "/bateas/ch/batea-12.webp",
+      "imageUrl2": "/bateas/ch/batea-12-3.webp"
+    },
+    {
+      "id": 29,
+      "imageUrl": "/bateas/ch/batea-recta-1.webp",
+      "imageUrl2": "/bateas/ch/batea-recta-1-3.webp"
+    },
+    {
+      "id": 30,
+      "imageUrl": "/bateas/arg/batea-8.webp",
+      "imageUrl2": "/bateas/arg/batea-8-1.webp"
+    },
+    {
+      "id": 31,
+      "imageUrl": "/bateas/arg/batea-9.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 32,
+      "imageUrl": "/bateas/ch/batea-18.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 33,
+      "imageUrl": "/bateas/arg/batea-10.webp",
+      "imageUrl2": "/bateas/arg/batea-10-1.webp"
+    },
+    {
+      "id": 34,
+      "imageUrl": "/bateas/arg/batea-11.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 35,
+      "imageUrl": "/bateas/arg/batea-recta-1.webp",
+      "imageUrl2": "/bateas/arg/batea-recta-2.webp"
+    }
+  ],
+  "camaras": [
+    {
+      "id": 36,
+      "imageUrl": "/camaras/camara-1.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 37,
+      "imageUrl": "/camaras/camara-1-1.webp",
+      "imageUrl2": "/camaras/camara-1-2.webp"
+    },
+    {
+      "id": 38,
+      "imageUrl": "/camaras/wic-1.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 39,
+      "imageUrl": "/camaras/wic-1-1.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 40,
+      "imageUrl": "/camaras/wic-1-2.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 41,
+      "imageUrl": "/camaras/wic-1-3.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 42,
+      "imageUrl": "/camaras/wic-1-4.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 43,
+      "imageUrl": "/camaras/wic-1-5.webp",
+      "imageUrl2": null
+    }
+  ],
+  "congelados": [
+    {
+      "id": 44,
+      "imageUrl": "/congelados/DSCN3101.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 45,
+      "imageUrl": "/congelados/P1010061.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 46,
+      "imageUrl": "/congelados/P1010060.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 47,
+      "imageUrl": "/congelados/DSCN3449.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 48,
+      "imageUrl": "/congelados/eh_500.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 49,
+      "imageUrl": "/congelados/pozo_frio.webp",
+      "imageUrl2": "/congelados/pozo_frio_azul.webp"
+    }
+  ],
+  "exhibidoras": [
+    {
+      "id": 50,
+      "imageUrl": "/exhibidoras/arg/exhibidora-1.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 51,
+      "imageUrl": "/exhibidoras/arg/exhibidora-2.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 52,
+      "imageUrl": "/exhibidoras/arg/exhibidora-3.webp",
+      "imageUrl2": "/exhibidoras/arg/exhibidora-3-1.webp"
+    },
+    {
+      "id": 53,
+      "imageUrl": "/exhibidoras/arg/exhibidora-4.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 54,
+      "imageUrl": "/exhibidoras/ch/exhibidora-1.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 55,
+      "imageUrl": "/exhibidoras/ch/exhibidora-3-1.webp",
+      "imageUrl2": "/exhibidoras/ch/exhibidora-3.webp"
+    },
+    {
+      "id": 56,
+      "imageUrl": "/exhibidoras/ch/exhibidora-4.webp",
+      "imageUrl2": "/exhibidoras/ch/exhibidora-4-1.webp"
+    },
+    {
+      "id": 57,
+      "imageUrl": "/exhibidoras/ch/exhibidora-5.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 58,
+      "imageUrl": "/exhibidoras/ch/exhibidora-5-1.webp",
+      "imageUrl2": null
+    },
+    {
+      "id": 59,
+      "imageUrl": "/exhibidoras/ch/vertical-24-puertas.webp",
+      "imageUrl2": null
+    }
+  ]
+}

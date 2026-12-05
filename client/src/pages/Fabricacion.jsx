@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import '../css/pages/fabricacion.css'
-import axios from 'axios';
 import DetallesModal from '../components/DetallesModal';
 import img from '../assets/logo.png'
 import Productos from '../components/Productos';
 import OffcanvasFabricacion from '../components/OffcanvasFabricacion';
+import fabricacionData from '../data/fabricacion.json'
 
 const categorias = [
   { id: 'murales', label: 'Murales' },
@@ -16,40 +16,13 @@ const categorias = [
 ];
 
 const Fabricacion = () => {
-  const API = import.meta.env.VITE_API_URL;
-  /* DETALLES */
-  const [murales, setMurales] = useState(null);
-  const [bateas, setBateas] = useState(null);
-  const [exhibidoras, setExhibidoras] = useState(null);
-  const [congelados, setCongelados] = useState(null);
-  const [camaras, setCamaras] = useState(null);
-  // const [vitrinas, setVitrinas] = useState(null);
-  const [usadas, setUsadas] = useState(null);
-  const [mensajeError, setMensajeError] = useState(null);
+  const murales = fabricacionData[0].murales;
+  const bateas = fabricacionData[1].bateas;
 
-  /* BOOLEANOS DE MODAL */
   const [muralesModal, setMuralesModal] = useState(false);
   const [bateasModal, setBateasModal] = useState(false);
-  const [exhibidorasModal, setExhibidorasModal] = useState(false);
-  const [congeladosModal, setCongeladosModal] = useState(false);
-  const [camarasModal, setCamarasModal] = useState(false);
-  // const [vitrinasModal, setVitrinasModal] = useState(false);
-  const [usadasModal, setUsadasModal] = useState(false);
-
-  async function getData() {
-    try {
-      const response = await axios.get(`${API}/fabricacion`);
-      setMurales(response.data[0].murales);
-      setBateas(response.data[1].bateas);
-      setMensajeError(null);
-    } catch (error) {
-      console.error("Error al obtener los datos:", error.message);
-      setMensajeError("Ocurrió un error al obtener los datos. Estamos trabajndo en ello.");
-    }
-  }
 
   useEffect(() => {
-    getData()
     window.scrollTo(0, 0)
   }, []);
 
@@ -83,7 +56,7 @@ const Fabricacion = () => {
               <i className="fa-solid fa-circle-info"></i> Ver detalles
             </button>
           </div>
-          <DetallesModal mensajeError={mensajeError} isOpen={muralesModal} onClose={() => setMuralesModal(false)} detalles={murales} imagen={img}/>
+          <DetallesModal isOpen={muralesModal} onClose={() => setMuralesModal(false)} detalles={murales} imagen={img}/>
           <Productos producto="murales" />
         </div>
       </section>
@@ -96,7 +69,7 @@ const Fabricacion = () => {
               <i className="fa-solid fa-circle-info"></i> Ver detalles
             </button>
           </div>
-          <DetallesModal mensajeError={mensajeError} isOpen={bateasModal} onClose={() => setBateasModal(false)} detalles={bateas} imagen={img}/>
+          <DetallesModal isOpen={bateasModal} onClose={() => setBateasModal(false)} detalles={bateas} imagen={img}/>
           <Productos producto="bateas" />
         </div>
       </section>
@@ -106,7 +79,6 @@ const Fabricacion = () => {
           <div className='fab-cat-head'>
             <h2 className="fab-cat-title">Exhibidoras</h2>
           </div>
-          <DetallesModal mensajeError={mensajeError} isOpen={exhibidorasModal} onClose={() => setExhibidorasModal(false)} detalles={exhibidoras} imagen={img}/>
           <Productos producto="exhibidoras" />
         </div>
       </section>
@@ -116,7 +88,6 @@ const Fabricacion = () => {
           <div className='fab-cat-head'>
             <h2 className="fab-cat-title">Congelados</h2>
           </div>
-          <DetallesModal mensajeError={mensajeError} isOpen={congeladosModal} onClose={() => setCongeladosModal(false)} detalles={congelados} imagen={img}/>
           <Productos producto="congelados" />
         </div>
       </section>
@@ -126,7 +97,6 @@ const Fabricacion = () => {
           <div className='fab-cat-head'>
             <h2 className="fab-cat-title">Cámaras y Walk In Cooler</h2>
           </div>
-          <DetallesModal mensajeError={mensajeError} isOpen={camarasModal} onClose={() => setCamarasModal(false)} detalles={camaras} imagen={img}/>
           <Productos producto="camaras" />
         </div>
       </section>
@@ -136,7 +106,6 @@ const Fabricacion = () => {
           <div className='fab-cat-head'>
             <h2 className="fab-cat-title">Usadas Reacondicionadas</h2>
           </div>
-          <DetallesModal mensajeError={mensajeError} isOpen={usadasModal} onClose={() => setUsadasModal(false)} detalles={usadas} imagen={img}/>
           <p className='fab-nota'>
             <i className="fa-solid fa-snowflake"></i>
             Consultanos por disponibilidad de equipos usados reacondicionados.

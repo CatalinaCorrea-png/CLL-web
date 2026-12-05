@@ -9,7 +9,7 @@ insert into imagenesfabricacion(producto,imageUrl,imageUrl2) values ('exhibidora
 insert into imagenesfabricacion(producto,imageUrl,imageUrl2) values ('exhibidoras','/exhibidoras/ch/exhibidora-4.webp', '/exhibidoras/ch/exhibidora-4-1.webp');
 insert into imagenesfabricacion(producto,imageUrl,imageUrl2) values ('exhibidoras', '/exhibidoras/ch/exhibidora-5.webp', null );
 insert into imagenesfabricacion(producto,imageUrl,imageUrl2) values ('exhibidoras', '/exhibidoras/ch/exhibidora-5-1.webp', null);
-insert into imagenesfabricacion(producto,imageUrl,imageUrl2) values ('exhibidoras', '/exhibidoras/ch/vertical-24-puertas .webp', null);
+insert into imagenesfabricacion(producto,imageUrl,imageUrl2) values ('exhibidoras', '/exhibidoras/ch/vertical-24-puertas.webp', null);
 
 SELECT * FROM imagenesfabricacion;
 -- DELETE FROM imagenesfabricacion WHERE id > 35;
